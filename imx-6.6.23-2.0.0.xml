@@ -29,7 +29,6 @@
 
   <project name="meta-arm"                   path="sources/meta-arm"                   remote="yp"          revision="8aa8a1f17f5b64bc691544f989f04fc83df98adb" upstream="scarthgap"/>
   <project name="meta-qt6"                   path="sources/meta-qt6"                   remote="qt"          revision="dc13e1bfda4a4757a08c2d6673bc4bac012c4a80" upstream="6.7.0" />
-  <project name="meta-qt5"                   path="sources/meta-qt5"                   remote="qt"          revision="554fc20c326a9b205169331644f0cb471619e63c" upstream="scarthgap" />
   <project name="meta-browser"               path="sources/meta-browser"               remote="ossystems"   revision="dc31889c0899971def535dc1c040edf18bc16691" />
   <project name="meta-security"              path="sources/meta-security"              remote="yp"          revision="11ea91192d43d7c2b0b95a93aa63ca7e73e38034" upstream="scarthgap"/>
   <project name="meta-timesys"               path="sources/meta-timesys"               remote="timesys"     revision="b96d8de949939ad08094f71ed6ed4f88eaf41d5e" upstream="master"/>
